@@ -1,0 +1,6 @@
+# Python >= 3.8 (capstone floor); tested on 3.14.8
+unicorn>=2.1.4
+capstone>=5.0.9
+pefile>=2024.8.26
+asn1crypto>=1.5.1
+cryptography>=50.0.2
